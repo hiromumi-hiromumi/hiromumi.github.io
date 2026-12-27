@@ -91,6 +91,86 @@
      }
     }
    ]
+  },
+  {
+   "id": "progear-slim-mini",
+   "cat": "pens",
+   "added": "2026-12-27",
+   "maker": {
+    "ja": "セーラー万年筆",
+    "en": "Sailor"
+   },
+   "name": {
+    "ja": "プロフェッショナルギア スリムミニ 金 アユールグレー",
+    "en": "Professional Gear Slim Mini Gold, Ayur Gray"
+   },
+   "comment": {
+    "ja": "普段から持ち歩く一本。短く、携帯性が最強です。高校の時の学ランと同じ配色です。",
+    "en": "Another pen I carry with me every day. It is short, and nothing beats it for portability. Its colors are the same as my high school uniform."
+   },
+   "specs": [
+    [
+     {
+      "ja": "ペン先",
+      "en": "Nib"
+     },
+     {
+      "ja": "14金・中型、中細",
+      "en": "14K gold, medium size, MF (medium-fine)"
+     }
+    ],
+    [
+     {
+      "ja": "方式",
+      "en": "Filling"
+     },
+     {
+      "ja": "カートリッジ・コンバーター両用",
+      "en": "Cartridge or converter"
+     }
+    ],
+    [
+     {
+      "ja": "素材",
+      "en": "Material"
+     },
+     {
+      "ja": "PMMA樹脂、金属部品はゴールドIP仕上げ",
+      "en": "PMMA resin with gold IP trim"
+     }
+    ],
+    [
+     {
+      "ja": "大きさ",
+      "en": "Size"
+     },
+     {
+      "ja": "φ17×109.5mm（筆記時132mm）",
+      "en": "17 mm diameter × 109.5 mm (132 mm when writing)"
+     }
+    ],
+    [
+     {
+      "ja": "重さ",
+      "en": "Weight"
+     },
+     {
+      "ja": "16.4g",
+      "en": "16.4 g"
+     }
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/pens-progear-slim-mini-ayur-gray-1.jpg",
+     "w": 1020,
+     "h": 1427,
+     "alt": {
+      "ja": "キャップを後ろに付けた、青みのある灰色の軸と金色の飾りの万年筆",
+      "en": "A blue-gray fountain pen with gold trim, its cap posted on the end"
+     }
+    }
+   ]
   }
  ]
 }
