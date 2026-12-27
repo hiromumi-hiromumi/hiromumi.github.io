@@ -1,0 +1,96 @@
+{
+ "categories": {
+  "pens": {
+   "name": {
+    "ja": "万年筆",
+    "en": "Fountain pens"
+   },
+   "intro": {
+    "ja": "書くという行為の道具。インクとの組み合わせも楽しむ。",
+    "en": "Tools for the act of writing. Pairing them with inks is part of the pleasure."
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "capless-matte-black",
+   "cat": "pens",
+   "added": "2026-12-27",
+   "maker": {
+    "ja": "パイロット",
+    "en": "Pilot"
+   },
+   "name": {
+    "ja": "キャップレス ブラックマット",
+    "en": "Capless Black Matte"
+   },
+   "comment": {
+    "ja": "普段から持ち歩く一本です。国産キャップレスはペン先が乾きにくく、しばらく使っていなくても文字が書ける利点があります。",
+    "en": "This is the pen I carry with me every day. The nib of this Japanese-made Capless is slow to dry out, so it still writes even after I have not used it for a while."
+   },
+   "specs": [
+    [
+     {
+      "ja": "品番",
+      "en": "Model"
+     },
+     {
+      "ja": "FC-18SR",
+      "en": "FC-18SR"
+     }
+    ],
+    [
+     {
+      "ja": "ペン先",
+      "en": "Nib"
+     },
+     {
+      "ja": "18金、EF（極細）",
+      "en": "18K gold, EF (extra fine)"
+     }
+    ],
+    [
+     {
+      "ja": "機構",
+      "en": "Mechanism"
+     },
+     {
+      "ja": "ノック式",
+      "en": "Retractable (push-button)"
+     }
+    ],
+    [
+     {
+      "ja": "色",
+      "en": "Color"
+     },
+     {
+      "ja": "ブラックマット",
+      "en": "Black Matte"
+     }
+    ],
+    [
+     {
+      "ja": "発売",
+      "en": "Released"
+     },
+     {
+      "ja": "2010年",
+      "en": "2010"
+     }
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/pens-capless-matte-black-1.jpg",
+     "w": 1020,
+     "h": 1360,
+     "alt": {
+      "ja": "木目の机に置いた、つや消しの黒い万年筆",
+      "en": "A matte black fountain pen on a wood-grain desk"
+     }
+    }
+   ]
+  }
+ ]
+}

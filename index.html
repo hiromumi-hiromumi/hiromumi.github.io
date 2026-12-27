@@ -114,14 +114,15 @@ h3{font-size:clamp(22px,2.7vw,30px)}
 <style>
 .reel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(5vw,20px,calc((100vw - 1080px)/2 + 5vw)) 20px;scroll-padding-inline:max(5vw,20px,calc((100vw - 1080px)/2 + 5vw));margin-top:44px;scrollbar-width:none}
 .reel::-webkit-scrollbar{display:none}
-.reel div{flex:0 0 min(78vw,340px);scroll-snap-align:start;min-height:400px;border-radius:28px;padding:32px;background:var(--tile);display:flex;flex-direction:column;justify-content:space-between}
+.reel>*{flex:0 0 min(78vw,340px);scroll-snap-align:start;min-height:400px;border-radius:28px;padding:32px;background:var(--tile);display:flex;flex-direction:column;justify-content:space-between}
 .reel h3{font-size:36px}.reel p{font-size:17px}
-.reel div:nth-child(1){background:#22262b;color:#f3f3f5}.reel div:nth-child(2){background:#1f3352;color:#eef3fb}.reel div:nth-child(3){background:#5b3322;color:#fbf0ea}.reel div:nth-child(4){background:#c99a66;color:#23160a}.reel div:nth-child(5){background:#4b4f3c;color:#f4f5ec}.reel div:nth-child(6){background:#d9dadd}
+.reel>*:nth-child(1){background:#22262b;color:#f3f3f5}.reel>*:nth-child(2){background:#1f3352;color:#eef3fb}.reel>*:nth-child(3){background:#5b3322;color:#fbf0ea}.reel>*:nth-child(4){background:#c99a66;color:#23160a}.reel>*:nth-child(5){background:#4b4f3c;color:#f4f5ec}.reel>*:nth-child(6){background:#d9dadd}
+.reel a b{display:block;margin-top:14px;font-weight:600}.reel a:hover b{text-decoration:underline;text-underline-offset:4px}
 .nav2{display:flex;justify-content:flex-end;gap:12px}.nav2 button{width:44px;height:44px;border:0;border-radius:50%;background:#e8e8ed;color:var(--ink);font:500 24px/1 inherit;font-family:inherit;cursor:pointer}.nav2 button:hover{background:#dcdce1}
 </style>
 <section id="interests"><div class="in"><h2 data-k="intH"></h2><p class="big" data-k="int"></p></div>
 <div class="reel" id="reel" tabindex="0" role="region" aria-label="Interests">
-<div><h3 data-k="i1"></h3><p data-k="i1d"></p></div><div><h3 data-k="i2"></h3><p data-k="i2d"></p></div><div><h3 data-k="i3"></h3><p data-k="i3d"></p></div><div><h3 data-k="i4"></h3><p data-k="i4d"></p></div><div><h3 data-k="i5"></h3><p data-k="i5d"></p></div><div><h3 data-k="i6"></h3><p data-k="i6d"></p></div></div>
+<div><h3 data-k="i1"></h3><p data-k="i1d"></p></div><a href="interests/pens.html"><h3 data-k="i2"></h3><p><span data-k="i2d"></span><b data-k="see"></b></p></a><div><h3 data-k="i3"></h3><p data-k="i3d"></p></div><div><h3 data-k="i4"></h3><p data-k="i4d"></p></div><div><h3 data-k="i5"></h3><p data-k="i5d"></p></div><div><h3 data-k="i6"></h3><p data-k="i6d"></p></div></div>
 <div class="in"><div class="nav2"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button></div>
 <p style="margin-top:20px"><b data-k="otherH"></b>　<span class="soft" data-k="other"></span></p></div></section>
 
@@ -276,6 +277,7 @@ h3{font-size:clamp(22px,2.7vw,30px)}
 "apple":{"ja":"Apple Podcastsで聴く","en":"Listen on Apple Podcasts"},
 "cta":{"ja":"研究テーマを見る","en":"Explore our research"},
 "markH":{"ja":"資格・活動","en":"Credentials and activities"},
+"see":{"ja":"コレクションを見る ›","en":"See the collection ›"},
 "more":{"ja":"くわしく見る","en":"Learn more"}
 }
 </script>
