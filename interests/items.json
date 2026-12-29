@@ -193,6 +193,97 @@
     }
    ],
    "no": 17
+  },
+  {
+   "id": "asvine-v200-titanium",
+   "cat": "pens",
+   "added": "2026-12-29",
+   "no": 21,
+   "maker": {
+    "ja": "Asvine",
+    "en": "Asvine"
+   },
+   "name": {
+    "ja": "V200 チタン",
+    "en": "V200 Titanium"
+   },
+   "comment": {
+    "ja": "チタン製は見た目より重たくなく、書きやすいです。持っているもので唯一のスケルトンで、インクに悩みます。インクによって常に表情を変える美しいペンです。",
+    "en": "Being titanium, it is not as heavy as it looks, and it writes easily. It is the only transparent pen I own, so I always agonize over which ink to use. It is a beautiful pen whose expression changes with every ink."
+   },
+   "specs": [
+    [
+     {
+      "ja": "ペン先",
+      "en": "Nib"
+     },
+     {
+      "ja": "スチール、M（中字）",
+      "en": "Steel, M (medium)"
+     }
+    ],
+    [
+     {
+      "ja": "方式",
+      "en": "Filling"
+     },
+     {
+      "ja": "バキューム吸入式（ボトルインク）",
+      "en": "Vacuum filling (bottled ink)"
+     }
+    ],
+    [
+     {
+      "ja": "素材",
+      "en": "Material"
+     },
+     {
+      "ja": "チタン、透明アクリル",
+      "en": "Titanium and clear acrylic"
+     }
+    ],
+    [
+     {
+      "ja": "大きさ・重さ",
+      "en": "Size and weight"
+     },
+     {
+      "ja": "φ15×145mm、37.5g",
+      "en": "15 mm diameter × 145 mm, 37.5 g"
+     }
+    ],
+    [
+     {
+      "ja": "国",
+      "en": "Country"
+     },
+     {
+      "ja": "中国",
+      "en": "China"
+     }
+    ],
+    [
+     {
+      "ja": "購入年",
+      "en": "Acquired"
+     },
+     {
+      "ja": "2024年",
+      "en": "2024"
+     }
+    ]
+   ],
+   "photos": [
+    {
+     "src": "photos/pens-asvine-v200-titanium-1.jpg",
+     "w": 1068,
+     "h": 1495,
+     "alt": {
+      "ja": "赤いインクが入った、透明な軸とチタンの万年筆",
+      "en": "A clear fountain pen with titanium parts, filled with red ink"
+     }
+    }
+   ]
   }
  ]
 }
