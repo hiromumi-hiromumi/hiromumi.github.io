@@ -31,16 +31,6 @@
    "specs": [
     [
      {
-      "ja": "品番",
-      "en": "Model"
-     },
-     {
-      "ja": "FC-18SR",
-      "en": "FC-18SR"
-     }
-    ],
-    [
-     {
       "ja": "ペン先",
       "en": "Nib"
      },
@@ -51,32 +41,52 @@
     ],
     [
      {
-      "ja": "機構",
-      "en": "Mechanism"
+      "ja": "方式",
+      "en": "Filling"
      },
      {
-      "ja": "ノック式",
-      "en": "Retractable (push-button)"
+      "ja": "ノック式、カートリッジ・コンバーター両用",
+      "en": "Retractable; cartridge or converter"
      }
     ],
     [
      {
-      "ja": "色",
-      "en": "Color"
+      "ja": "素材",
+      "en": "Material"
      },
      {
-      "ja": "ブラックマット",
-      "en": "Black Matte"
+      "ja": "真鍮、マットブラック塗装",
+      "en": "Brass with matte black finish"
      }
     ],
     [
      {
-      "ja": "発売",
-      "en": "Released"
+      "ja": "大きさ・重さ",
+      "en": "Size and weight"
      },
      {
-      "ja": "2010年",
-      "en": "2010"
+      "ja": "φ13.4×140mm、30g",
+      "en": "13.4 mm diameter × 140 mm, 30 g"
+     }
+    ],
+    [
+     {
+      "ja": "国",
+      "en": "Country"
+     },
+     {
+      "ja": "日本",
+      "en": "Japan"
+     }
+    ],
+    [
+     {
+      "ja": "購入年",
+      "en": "Acquired"
+     },
+     {
+      "ja": "2018年",
+      "en": "2018"
      }
     ]
    ],
@@ -90,7 +100,8 @@
       "en": "A matte black fountain pen on a wood-grain desk"
      }
     }
-   ]
+   ],
+   "no": 15
   },
   {
    "id": "progear-slim-mini",
@@ -115,8 +126,8 @@
       "en": "Nib"
      },
      {
-      "ja": "14金・中型、中細",
-      "en": "14K gold, medium size, MF (medium-fine)"
+      "ja": "14金・中型",
+      "en": "14K gold, medium size"
      }
     ],
     [
@@ -141,22 +152,32 @@
     ],
     [
      {
-      "ja": "大きさ",
-      "en": "Size"
+      "ja": "大きさ・重さ",
+      "en": "Size and weight"
      },
      {
-      "ja": "φ17×109.5mm（筆記時132mm）",
-      "en": "17 mm diameter × 109.5 mm (132 mm when writing)"
+      "ja": "φ17×109.5mm（筆記時132mm）、16.4g",
+      "en": "17 mm diameter × 109.5 mm (132 mm when writing), 16.4 g"
      }
     ],
     [
      {
-      "ja": "重さ",
-      "en": "Weight"
+      "ja": "国",
+      "en": "Country"
      },
      {
-      "ja": "16.4g",
-      "en": "16.4 g"
+      "ja": "日本",
+      "en": "Japan"
+     }
+    ],
+    [
+     {
+      "ja": "購入年",
+      "en": "Acquired"
+     },
+     {
+      "ja": "2023年",
+      "en": "2023"
      }
     ]
    ],
@@ -170,7 +191,8 @@
       "en": "A blue-gray fountain pen with gold trim, its cap posted on the end"
      }
     }
-   ]
+   ],
+   "no": 17
   }
  ]
 }
